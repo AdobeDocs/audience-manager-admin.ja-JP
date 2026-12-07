@@ -24,11 +24,9 @@ topic_v2:
     internal-label: Data collection
 source-git-commit: d2bed13a6ac7d38ae79b65d492b6de0ca6b6d488
 workflow-type: tm+mt
-source-wordcount: 944
+source-wordcount: '945'
 ht-degree: 100%
-
 ---
-
 # 会社プロファイルの作成 {#create-a-company-profile}
 
 Audience Manager の Admin ツールの [!UICONTROL Companies] ページを使用して、新しい会社を作成します。
@@ -51,16 +49,16 @@ Audience Manager の Admin ツールの [!UICONTROL Companies] ページを使�
      Audience Manager では、[!UICONTROL Data Collection Server]（DCS）のサブドメインを使用します。 前述の例では、[!UICONTROL DCS] での会社の完全な [!DNL URL] は [!DNL acmecorp.demdex.net] となります。
 
    * **[!UICONTROL Lifecyle]**：会社の目的のステージを表します。
-      * **[!UICONTROL Active]**：会社がアクティブな Audience Manager クライアントであることを表します。 [!UICONTROL Active] アカウントとは、コンサルティングだけでなく、Audience Manager SKU についても取引がある顧客を表します。
-      * **[!UICONTROL Demo]**：会社がデモ目的のみであることを表します。 架空のレポートデータが自動的に作成されます。
-      * **[!UICONTROL Prospect]**：会社が Audience Manager の見込み顧客であることを表します。例えば、無償の [!DNL POC] を付与される会社や、販売デモのアカウント設定などが該当します。
-      * **[!UICONTROL Test]**：会社が内部テスト専用であることを表します。
+     * **[!UICONTROL Active]**：会社がアクティブな Audience Manager クライアントであることを表します。 [!UICONTROL Active] アカウントとは、コンサルティングだけでなく、Audience Manager SKU についても取引がある顧客を表します。
+     * **[!UICONTROL Demo]**：会社がデモ目的のみであることを表します。 架空のレポートデータが自動的に作成されます。
+     * **[!UICONTROL Prospect]**：会社が Audience Manager の見込み顧客であることを表します。例えば、無償の [!DNL POC] を付与される会社や、販売デモのアカウント設定などが該当します。
+     * **[!UICONTROL Test]**：会社が内部テスト専用であることを表します。
 
    * **[!UICONTROL Account Types]**：この会社のすべてのアカウントタイプを表します。 どのアカウントタイプも、他のタイプと相互に排他的ではありません。
-      * **[!UICONTROL Full AAM]**：会社が完全な Adobe Audience Manager アカウントを保有し、ユーザーにログインアクセス権が付与されることを表します。
-      * **[!UICONTROL MMP]**：[!UICONTROL Master Marketing Profile]（[!UICONTROL MMP]機能を会社が使用できる状態であることを表します。 [!UICONTROL MMP] を使用すると、すべての訪問者に割り当てられ、Audience Manager で使用される一意の [!UICONTROL Experience Cloud ID]（[!DNL MCID]）を使用して Experience Cloud 全体でオーディエンスを共有できます。 このアカウントタイプを選択すると、[!UICONTROL Experience Cloud ID Service] も自動的に選択されます。
+     * **[!UICONTROL Full AAM]**：会社が完全な Adobe Audience Manager アカウントを保有し、ユーザーにログインアクセス権が付与されることを表します。
+     * **[!UICONTROL MMP]**：[!UICONTROL Master Marketing Profile]（[!UICONTROL MMP]機能を会社が使用できる状態であることを表します。 [!UICONTROL MMP] を使用すると、すべての訪問者に割り当てられ、Audience Manager で使用される一意の [!UICONTROL Experience Cloud ID]（[!DNL MCID]）を使用して Experience Cloud 全体でオーディエンスを共有できます。 このアカウントタイプを選択すると、[!UICONTROL Experience Cloud ID Service] も自動的に選択されます。
 
-        詳しくは、[Experience Cloud Audiences](https://experienceleague.adobe.com/docs/core-services/interface/services/audiences/audience-library.html?lang=ja) を参照してください。
+       詳しくは、[Experience Cloud Audiences](https://experienceleague.adobe.com/docs/core-services/interface/services/audiences/audience-library.html?lang=ja) を参照してください。
 
    * **[!UICONTROL Data Source]**：会社が Audience Manager 内のサードパーティのデータプロバイダーであることを表します。
    * **[!UICONTROL Targeting Partner]**：会社が Audience Manager ユーザーのターゲティングプラットフォームとして機能することを表します。
@@ -98,16 +96,16 @@ Audience Manager の Admin ツールの [!UICONTROL Companies] ページを使�
 
    * **[!UICONTROL imsOrgld]**：（[!UICONTROL Identity Management System Organization ID]）この ID を使用すると、会社を Adobe Experience Cloud と接続できます。
    * **[!UICONTROL Lifecyle]**：会社の目的のステージを表します。
-      * **[!UICONTROL Active]**：会社がアクティブな Audience Manager クライアントであることを表します。 アクティブなアカウントとは、コンサルティングだけでなく、Audience Manager SKU についても取引がある顧客を指します。
-      * **[!UICONTROL Demo]**：会社がデモ目的のみであることを表します。 架空のレポートデータが自動的に作成されます。
-      * **[!UICONTROL Prospect]**：会社が Audience Manager の見込み顧客であることを表します。例えば、無償の [!DNL POC] を付与される会社や、販売デモのアカウント設定などが該当します。
-      * **[!UICONTROL Test]**：会社が内部テスト専用であることを表します。
+     * **[!UICONTROL Active]**：会社がアクティブな Audience Manager クライアントであることを表します。 アクティブなアカウントとは、コンサルティングだけでなく、Audience Manager SKU についても取引がある顧客を指します。
+     * **[!UICONTROL Demo]**：会社がデモ目的のみであることを表します。 架空のレポートデータが自動的に作成されます。
+     * **[!UICONTROL Prospect]**：会社が Audience Manager の見込み顧客であることを表します。例えば、無償の [!DNL POC] を付与される会社や、販売デモのアカウント設定などが該当します。
+     * **[!UICONTROL Test]**：会社が内部テスト専用であることを表します。
    * **[!UICONTROL Account Types]**：この会社のすべてのアカウントタイプを表します。 どのアカウントタイプも、他のタイプと相互に排他的ではありません。
-      * **[!UICONTROL Full AAM]**：会社が完全な Adobe Audience Manager アカウントを保有し、ユーザーにログインアクセス権が付与されることを表します。
-      * **[!UICONTROL MMP]**：マスターマーケティングプロファイル（[!UICONTROL MMP]）機能を会社が使用できる状態であることを表します。
+     * **[!UICONTROL Full AAM]**：会社が完全な Adobe Audience Manager アカウントを保有し、ユーザーにログインアクセス権が付与されることを表します。
+     * **[!UICONTROL MMP]**：マスターマーケティングプロファイル（[!UICONTROL MMP]）機能を会社が使用できる状態であることを表します。
 
-        このアカウントタイプを選択すると、**[!UICONTROL Visitor ID Service]** も自動的に選択されます。
-詳しくは、[Experience Cloud Audiences](https://experienceleague.adobe.com/docs/core-services/interface/services/audiences/audience-library.html?lang=ja) を参照してください。
+       このアカウントタイプを選択すると、**[!UICONTROL Visitor ID Service]** も自動的に選択されます。
+       詳しくは、[Experience Cloud Audiences](https://experienceleague.adobe.com/docs/core-services/interface/services/audiences/audience-library.html?lang=ja) を参照してください。
 
    * **[!UICONTROL Data Source]**：会社が Audience Manager 内のサードパーティのデータプロバイダーであることを表します。
    * **[!UICONTROL Targeting Partner]**：会社が Audience Manager ユーザーのターゲティングプラットフォームとして機能することを表します。
@@ -117,9 +115,9 @@ Audience Manager の Admin ツールの [!UICONTROL Companies] ページを使�
 
    * **[!UICONTROL Agency]**：会社がエージェンシーアカウントを保有することを表します。
    * **[!UICONTROL Features]**：目的のオプションを選択します。
-      * **[!UICONTROL Password Expiration]**：この会社内のすべてのユーザーパスワードが 90 日後に期限切れになるよう設定し、Audience Manager のセキュリティを強化します。
-      * **[!UICONTROL Reporting]**：この会社での Audience Manager レポートを有効にします。
-      * **[!UICONTROL Role Based Access Controls]**：この会社の役割ベースのアクセス制御を有効にします。 役割ベースのアクセス制御により、アクセス権がそれぞれ異なるユーザーグループを作成できます。 これらのグループ内の個々のユーザーは、Audience Manager の特定の機能にしかアクセスできません。
+     * **[!UICONTROL Password Expiration]**：この会社内のすべてのユーザーパスワードが 90 日後に期限切れになるよう設定し、Audience Manager のセキュリティを強化します。
+     * **[!UICONTROL Reporting]**：この会社での Audience Manager レポートを有効にします。
+     * **[!UICONTROL Role Based Access Controls]**：この会社の役割ベースのアクセス制御を有効にします。 役割ベースのアクセス制御により、アクセス権がそれぞれ異なるユーザーグループを作成できます。 これらのグループ内の個人ユーザーは、Audience Manager の特定の機能にしかアクセスできません。
 
 1. 「**[!UICONTROL Submit Updates]**」をクリックします。
 

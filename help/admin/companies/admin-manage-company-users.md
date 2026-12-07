@@ -11,11 +11,9 @@ product_v2:
     internal-label: Audience Manager
 source-git-commit: d2bed13a6ac7d38ae79b65d492b6de0ca6b6d488
 workflow-type: tm+mt
-source-wordcount: 272
+source-wordcount: '272'
 ht-degree: 100%
-
 ---
-
 # 会社ユーザーの管理 {#manage-company-users}
 
 Audience Manager の新規宛先を作成するか、既存の宛先を編集または削除します。
@@ -40,10 +38,10 @@ Audience Manager の新規宛先を作成するか、既存の宛先を編集ま
    * **[!UICONTROL IMS ID]**：ユーザーの [!UICONTROL Identity Management System ID]。 この ID により、ユーザーはアドビのソリューションを Adobe Experience Cloud にリンクすることができます。
    * **[!UICONTROL Is Admin]**：このユーザーを Audience Manager 管理ユーザーにします。 管理者はこのパートナーに対して Audience Manager のすべてのユーザー役割を持っています。
    * **[!UICONTROL Status]**：新しいユーザーの作成時、このフィールドには最初に「**[!UICONTROL Pending]**」と表示されます。この状態は、ユーザーがログインして臨時パスワードをリセットするまで続きます。 既存のユーザーを編集する場合、次のいずれかのステータスを選択できます。
-      * **[!UICONTROL Active]**：このユーザーがアクティブな Audience Manager ユーザーであることを表します。
-      * **[!UICONTROL Deactivated]**：このユーザーが非アクティブな Audience Manager ユーザーであることを表します。
-      * **[!UICONTROL Expired]**：このユーザーが有効期限切れであることを表します。
-      * **[!UICONTROL Locked Out]**：このユーザーがロックアウトされていることを表します。
+     * **[!UICONTROL Active]**：このユーザーがアクティブな Audience Manager ユーザーであることを表します。
+     * **[!UICONTROL Deactivated]**：このユーザーが非アクティブな Audience Manager ユーザーであることを表します。
+     * **[!UICONTROL Expired]**：このユーザーが有効期限切れであることを表します。
+     * **[!UICONTROL Locked Out]**：このユーザーがロックアウトされていることを表します。
 
 1. 「**[!UICONTROL Submit]**」をクリックします。
 
